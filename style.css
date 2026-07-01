@@ -1,0 +1,806 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    font-family: "Raleway", Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background-color: white;
+    font-size: 20px;
+    font-weight: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    height: 46px;
+}
+
+.items {
+    display: flex;
+    align-items: stretch;
+    width: 33%;
+    justify-content: space-between;
+}
+
+.item {
+    display: flex;
+    align-items: stretch;
+    width: auto;
+    justify-content: flex-end;
+    flex-shrink: 0;
+}
+
+.i1 {
+    color: white;
+    background-color: #F44336;
+    text-decoration: none;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.i1 i {
+    margin: 0px 7px;
+}
+
+.i2, .i3, .i4 {
+    color: black;
+    text-decoration: none;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+}
+
+.i5 {
+    color: black;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    background-color: rgb(241, 241, 241);
+    white-space: nowrap;
+}
+
+.i1:hover { background-color: #ccc; }
+.i2:hover { background-color: #ccc; }
+.i3:hover { background-color: #ccc; }
+.i4:hover { background-color: #ccc; }
+.i5:hover { background-color: #ccc; }
+
+.hotel {
+    position: relative;
+}
+
+.hotel img {
+    width: 100%;
+    object-fit: cover;
+    height: 671px;
+    display: block;
+}
+
+.Box {
+    position: absolute;
+    top: 380px;
+    left: 20px;
+    transform: translate(0%, -50%);
+    background-color: white;
+    width: 590px;
+    height: 330px;
+}
+
+.info {
+    z-index: 2;
+    padding-top: 1px;
+    padding-left: 10px;
+    height: 70px;
+    background-color: #F44336;
+    color: white;
+}
+
+.info h2 {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    font-size: 40px;
+    font-weight: 200;
+    margin: 10px;
+}
+
+.info img {
+    padding: 5px;
+}
+
+.check {
+    display: flex;
+    justify-content: space-around;
+}
+
+.in {
+    display: flex;
+    flex-direction: column;
+}
+
+#in1 {
+    width: 240px;
+    padding: 10px;
+    height: 48px;
+}
+
+label {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+input {
+    line-height: 1.5em;
+    width: 200px;
+    font-size: 20px;
+    margin-bottom: 25px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.people {
+    display: flex;
+    justify-content: space-around;
+}
+
+.search {
+    color: #fff !important;
+    background-color: #616161 !important;
+    border: none;
+    padding: 10px 20px;
+    vertical-align: middle;
+    overflow: hidden;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    margin-left: 30px;
+    font-size: 15px;
+}
+
+.search:hover {
+    background-color: #ccc !important;
+    color: black !important;
+}
+
+.search1 {
+    width: 230px;
+    background-color: black;
+    color: #fff;
+    height: 48px;
+    border-style: none;
+}
+
+.search1:hover {
+    background-color: #ccc;
+    color: black;
+}
+
+.search i {
+    margin-right: 10px;
+}
+
+input:focus {
+    border: 2px solid black;
+}
+
+.info1 {
+    padding: 15px;
+}
+
+.rooms h1 {
+    font-weight: 300;
+    padding-left: 10px;
+}
+
+.rooms p {
+    font-weight: 100;
+    padding-left: 10px;
+    font-size: 20px;
+}
+
+.check1 {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+.choose {
+    display: flex;
+    justify-content: space-around;
+    margin: 5px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.c1, .c2, .c3 {
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.3);
+    height: 512px;
+    width: 385px;
+}
+
+h1 {
+    font-weight: 200;
+    margin: 10px;
+}
+
+h3 {
+    font-weight: 100;
+    color: #616161;
+    margin: 10px;
+}
+
+p {
+    font-weight: 200;
+    font-size: 20px;
+    margin: 10px;
+}
+
+h5 {
+    font-weight: 200;
+    font-size: 20px;
+    margin: 10px;
+}
+
+.cr {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    width: 95%;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-bottom: 25px;
+    font-size: 15px;
+    border-style: none;
+    cursor: pointer;
+}
+
+.cr:hover {
+    background-color: #ccc;
+    color: black;
+}
+
+.About {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.paragraph {
+    width: 400px;
+    padding: 10px;
+}
+
+.map img {
+    width: 825px;
+    height: 500px;
+    filter: grayscale(75%);
+    max-width: 100%;
+}
+
+.about1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.address, .phone, .email {
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 100;
+}
+
+.address i, .phone i, .email i {
+    color: #F44336;
+}
+
+.about2 {
+    background-color: #F44336;
+    min-height: 80px;
+    padding: 20px 35px;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    margin: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about2 i {
+    background-color: #ff5722;
+    color: #fff;
+    margin-right: 20px;
+    padding: 8px 16px;
+}
+
+.ourhotels {
+    padding-left: 15px;
+}
+
+.ourhotels h2 {
+    font-weight: 200;
+}
+
+.ourhotels h5 {
+    font-weight: 200;
+    margin-bottom: 20px;
+    margin-left: 0px;
+}
+
+.location {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 220px 220px;
+    gap: 15px;
+    height: 500px;
+    margin: 15px;
+}
+
+.teree {
+    grid-column: 1 / 2;
+    grid-row: 1 / 3;
+    position: relative;
+    height: 454px;
+}
+
+.newyork {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    position: relative;
+    height: 220px;
+}
+
+.sanfran {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+    position: relative;
+    height: 220px;
+}
+
+.pisa {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    position: relative;
+    height: 220px;
+}
+
+.paris {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+    position: relative;
+    height: 220px;
+}
+
+.location img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.location span {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 18px;
+}
+
+.subscribe {
+    background-color: black;
+    opacity: 0.60;
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+.subscribe h2 {
+    font-weight: 200;
+    padding-left: 10px;
+    padding-top: 30px;
+}
+
+.subscribe h6 {
+    font-weight: 100;
+    font-size: 15px;
+    padding-bottom: 10px;
+    margin: 0px 10px;
+}
+
+.subscribe p {
+    font-weight: 100;
+    font-size: 15px;
+    margin-left: 10px;
+    margin-bottom: 0px;
+}
+
+.subscribe label {
+    font-weight: 200;
+    width: 100%;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+#email {
+    font-weight: 200;
+    width: 98%;
+    padding-top: 10px;
+    line-height: 1.3em;
+    padding-left: 10px;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.subscribe input {
+    font-size: 15px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.button {
+    background-color: #F44336;
+    color: white;
+    font-size: 15px;
+    margin-left: 10px;
+    padding: 10px;
+    margin-bottom: 30px;
+    margin-top: 5px;
+    border-style: none;
+}
+
+.subscribe:hover {
+    opacity: 1;
+}
+
+.subscribe .button:hover {
+    background-color: #ccc;
+    cursor: pointer;
+    color: black;
+}
+
+.contact h1 {
+    font-weight: 200;
+    padding: 10px;
+}
+
+.contact p {
+    font-weight: 100;
+    padding: 0px 10px;
+}
+
+.contact i {
+    color: #F44336;
+    margin-left: 20px;
+    margin-right: 10px;
+    padding-right: 5px;
+}
+
+#name {
+    width: 98%;
+    padding-left: 10px;
+    font-size: 15px;
+    font-weight: 100;
+    margin-bottom: 5px;
+}
+
+#name:focus, #email:focus, #message:focus {
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+#message {
+    width: 98%;
+    font-size: 15px;
+    font-weight: 100;
+    margin-bottom: 5px;
+}
+
+.smessage {
+    background-color: black;
+    color: white;
+    font-size: 13px;
+    padding: 13px 23px;
+    border-style: none;
+    cursor: pointer;
+}
+
+.smessage:hover {
+    color: black;
+    background-color: #ccc;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    color: #fff;
+    height: 200px;
+}
+
+.footer h3 {
+    color: white;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+.footer p {
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.footer a {
+    color: white;
+}
+
+.icons {
+    margin-bottom: 10px;
+    margin-top: 20px;
+    font-size: 20px;
+    gap: 12px;
+    display: flex;
+}
+
+.icons i {
+    margin: 0 6px;
+}
+
+@media (max-width: 1024px) {
+    
+#in1{
+        
+        height:50px;
+    }
+    .item {
+        width: auto;
+        flex-shrink: 0;
+    }
+
+    .Box {
+        width: 480px;
+    }
+
+    .map img {
+        width: 100%;
+        height: 400px;
+    }
+
+    .location {
+        grid-template-columns: 2fr 1fr 1fr;
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .items {
+        width: auto;
+        flex: 1;
+        justify-content:flex-start !important;
+    }
+
+    .item {
+        width: auto;
+        flex-shrink: 0;
+    }
+
+    .i1, .i2, .i3, .i4, .i5 {
+        padding: 0 10px;
+        font-size: 15px;
+    }
+
+    .hotel img {
+        height: 400px;
+    }
+
+    .Box {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        height: auto;
+    }
+
+    .check {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .people {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    input {
+        width: 100%;
+    }
+    .in{
+        width:100%;
+    }
+    #in1{
+        width:100%;
+        height:50px;
+    }
+
+
+    .choose {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .c1, .c2, .c3 {
+        width: 90%;
+        height: auto;
+    }
+
+    .About {
+        flex-direction: column;
+    }
+
+    .paragraph {
+        width: 100%;
+    }
+
+    .map img {
+        width: 100%;
+        height: 300px;
+    }
+
+    .about1 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-left: 20px;
+    }
+
+    .location {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        height: auto;
+    }
+
+    .teree {
+        grid-column: 1 / 3;
+        grid-row: 1 / 2;
+        height: 250px;
+    }
+
+    .newyork {
+        grid-column: 1 / 2;
+        grid-row: 2 / 3;
+        height: 180px;
+    }
+
+    .sanfran {
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+        height: 180px;
+    }
+
+    .pisa {
+        grid-column: 1 / 2;
+        grid-row: 3 / 4;
+        height: 180px;
+    }
+
+    .paris {
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+        height: 180px;
+    }
+
+    .check1 {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 20px;
+    }
+
+    .search1 {
+        width: 100%;
+    }
+}
+
+@media (max-width: 425px) {
+    .i1, .i2, .i3, .i4, .i5 {
+        padding: 0 8px;
+        font-size: 13px;
+    }
+
+    .hotel img {
+        height: 280px;
+    }
+
+    .info h2 {
+        font-size: 26px;
+    }
+
+    .c1, .c2, .c3 {
+        width: 100%;
+    }
+    #in1{
+        
+        height:50px;
+    }
+
+    .location {
+        grid-template-columns: 1fr;
+        height: auto;
+    }
+
+    .teree { grid-column: 1/2; grid-row: 1/2; height: 220px; }
+    .newyork { grid-column: 1/2; grid-row: 2/3; height: 180px; }
+    .sanfran { grid-column: 1/2; grid-row: 3/4; height: 180px; }
+    .pisa { grid-column: 1/2; grid-row: 4/5; height: 180px; }
+    .paris { grid-column: 1/2; grid-row: 5/6; height: 180px; }
+
+    .about2 {
+        font-size: 15px;
+        padding: 20px;
+    }
+
+    p, .rooms p {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 375px) {
+    .i1, .i2, .i3, .i4, .i5 {
+        padding: 0 6px;
+        font-size: 12px;
+    }
+
+    .hotel img {
+        height: 240px;
+    }
+#in1{
+        
+        height:50px;
+    }
+    .info h2 {
+        font-size: 22px;
+    }
+
+    input {
+        font-size: 15px;
+        padding: 6px;
+    }
+
+    .c1, .c2, .c3 {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    p, .rooms p {
+        font-size: 14px;
+    }
+
+    h5 {
+        font-size: 16px;
+    }
+
+    .about2 {
+        font-size: 13px;
+        padding: 15px;
+    }
+
+    .footer {
+        height: auto;
+        padding: 20px;
+    }
+}
